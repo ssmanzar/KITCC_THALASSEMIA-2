@@ -1,0 +1,25 @@
+ONLINE SETUP - Super Admin + 3 Users (Supabase)
+
+1) supabase.com par free project banayein.
+2) supabase-setup.sql kholein. Neeche "STARTING PASSWORDS" mein passwords badal lein (ya baad mein
+   Admin panel se badlein). Phir Supabase > SQL Editor mein poora paste karke Run karein.
+   Is se 4 login ban jate hain:
+        Login ID: admin   (Super Admin)   password: Admin@12345
+        Login ID: user1   (User)          password: User1@12345
+        Login ID: user2   (User)          password: User2@12345
+        Login ID: user3   (User)          password: User3@12345
+3) Supabase > Project Settings > API se "Project URL" aur "anon public key" copy karein.
+4) index.html ko online host karein (Netlify Drop: app.netlify.com/drop par file drag karein) aur
+   har computer par wohi link kholein.
+5) Login screen par (pehli dafa) URL + anon key, phir Login ID, password aur Computer (A/B/C/D) chunein.
+   Har computer ka alag letter rakhein.
+
+SUPER ADMIN (admin) ko menu mein "Admin" tab milta hai:
+ - Dashboard: kul patients/screenings/camps/tokens, aaj ki nayi entries
+ - User-wise entries: kis user ne kitni entry ki, last activity
+ - Users: naya user add, password reset, user band/active, user <-> admin
+ - Recent activity: kis ne kya save/delete kiya
+Baqi users ko Admin tab nazar nahi aata. Band kiya hua user login nahi kar sakta aur data bhi nahi dekh sakta.
+
+Pehli login ke baad admin ka password foran badal lein (Admin tab > Password reset).
+Agar pehle wala setup chala chuke hain to naya supabase-setup.sql dobara run karna safe hai (data delete nahi hota).
